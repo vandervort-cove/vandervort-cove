@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hi there 👋 
+-Seattle Pacific University 2026, majoring in ecology and minoring in data science
 <!--
 **vandervort-cove/vandervort-cove** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
